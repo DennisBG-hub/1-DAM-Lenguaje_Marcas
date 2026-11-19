@@ -1,0 +1,47 @@
+1: B    V
+2: A    V
+3: B    M
+4: C    
+5: B    
+6: A    
+7: A    
+8: C    
+9: C    
+10: B   
+11: D   
+12: C   
+13: A   
+14: B   
+15: C   
+16: A   
+17: A   
+18: B   
+19: D   
+20: B   
+21: C   
+22: D   
+23: B   
+24: A   
+25: D   
+26: B   
+27: C   
+
+Desarrollo 1:
+Porque hay que seguir una jerarquia con h1 y h2. Abriria un css y le pondria una fuente mas pequeña a ese <p></p>
+
+Desarrollo 2:
+Un XML mal formado es un XML que tiene fallos sintacticos dentro del propio documento XML, mientras que uno valido es uno que esta bien sintacticamente y coincide con su XSD correspondiente
+
+Desarrollo 3:
+JSON: {"id:" "P001", "nombre": "Raton", "precio": 19.99, "stock": 20, "activo": true}
+XML:<?xml version="1.0" encoding="UTF-8"?>
+    <producto>
+        <id>P001</id>
+        <nombre>Ratón</nombre>
+        <precio>19.99</precio>
+        <stock>20</stock>
+        <activo>true</activo>
+    </producto>
+Las 1º diferencia es la forma de definir un numero o un texto, ya que en JSON se usan comillas solo para el texto mientras que en XML no hay que poner comillas da igual el tipo de campo,
+La 2º diferencia es la estructura de niveles, mientras que en JSON se pone una coma para saltar al siguiente campo, en xml se abre otro <> </> ,
+La 3º diferencia es el soporte de metadatos, en JSON no hace falta especificarlo, mientras que en XML si es obligatorio especificarlo.

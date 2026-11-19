@@ -1,0 +1,56 @@
+{
+    "hotel": {
+        "datos generales": {
+            "nombre": "Hotel Costa Valencia", "estrellas": 4, "hotel en activo": true, "Check-in": "14:00", "Check-out": "12:00"
+        },
+        "direccion": {
+            "calle": "Avenida del Puerto", "numero": 120, "ciudad": "Valencia", "codigo postal": 46023, "coordenadas en el mapa": "39.4699 y -0.3763"    
+        },
+        "contacto": {
+            "contacto": {
+                "email": "reseravs@costavalencia.example", "telefonos": { "telefono 1" : 961112233, "telefono 2" : 961112244 }, "web" : null
+            }
+        },
+        "servicios":[ 
+            "wifi", "desayuno", "parking", "spa"
+        ],
+        "habitaciones": [
+            {
+                "id": "H101", "numero": 101, "nombre": "Habitacion Doble", "precio noche": 89.90, "capacidad": 2 , "disponibilidad": true, "ubicacion": {"planta": "Planta 1", "orintacion": "Mar"}, "valoracion": [4.5, 5], "equipamiento": {"tv": true, "aire acondicionado": true, "minibar": true}
+            },
+            {
+                "id": "H205", "numero": 205, "nombre": "Suite Mar", "precio noche": 189.00, "capacidad": 4 , "disponibilidad": true, "ubicacion": {"planta": "Planta 2", "orintacion": "Mar"}, "valoracion": [5, 5], "equipamiento": {"tv": true, "aire acondicionado": true, "Jacuzzi": true, "terraza": true}
+            },
+            {
+                "id": "H310", "numero": 310, "nombre": "Individual Economica", "precio noche": 59.50, "capacidad": 1 , "disponibilidad": false, "ubicacion": {"planta": "Planta 3", "orintacion": "Ciudad"}, "valoracion": [], "equipamiento": {}
+            }
+        ],
+        "clientes": [
+            {
+                "id": "C001", "nombre": "Laura Gomez", "nacimineto": "1988-04-12", "documento": {"tipo": "DNI", "numero": "12345678Z"}, "fidelidad": {"tipo": "Oro", "puntos": 1250}, "preferencias": ["planta alta", "almohada extra"]               
+            },
+            {
+                "id": "C002", "nombre": "Marc Soler", "nacimineto": "1995-09-30", "documento": {"tipo": "Pasaporte", "numero": "XK918273"}, "fidelidad": null, "preferencias": []               
+            },
+            {
+                "id": "C003", "nombre": "Anna Petrova", "nacimineto": "1979-01-22", "documento": {"tipo": "NIE", "numero": "Y1234567X"}, "fidelidad": {"tipo": "Plata", "puntos": 430}, "preferencias": ["sin gluten"]               
+            }
+            
+        ],
+        "reservas": [
+            {
+                "id": "R001", "cliente": "C001", "habitacion": "H101", "fechas": {"entrada": "2026-12-10", "salida": "2026-12-13"}, "estado": "confirmada", "pagada": true, "extras": [["desayuno", 12.50, 3], ["parking", 15.00, 3]], "pago": {"metodo": "tarjeta", "total": 387.42}, "desglose": {"habitacion": 269.70, "extras": 82.50, "impuestos": 30.97}, "nota": "llegada tardia"
+            },
+            {
+                "id": "R002", "cliente": "C002", "habitacion": "H205", "fechas": {"entrada": "2026-12-20", "salida": "2026-12-22"}, "estado": "pendiente", "pagada": false, "extras":[], "pago": null, "notas": null
+            },
+            {
+                "id": "R003", "cliente": "C003", "habitacion": "H101", "fechas": {"entrada": "2027-01-05", "salida": "2027-01-08"}, "estado": "confirmada", "pagada": true, "extras": [["spa", 40.00, 1]], "pago": {"metodo": "transferencia", "total": 387.42}, "desglose": {"habitacion": 269.70, "extras": 40.00, "impuestos": 30.97 }, "nota": "sin gluten"
+            },
+            {
+                "id": "R004", "cliente": "C001", "habitacion": "H205", "fechas": {"entrada": "2027-02-14", "salida": "2027-02-16"}, "estado": "cancelada", "pagada": false, "extras": [], "pago": null, "notas": "cancela por la clienta"
+            }
+        ]
+        
+    }
+}

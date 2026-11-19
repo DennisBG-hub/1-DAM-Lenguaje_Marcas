@@ -1,0 +1,3 @@
+Para estrellas he cogido un int porque solo pueden ser numeros
+Para codigo postal lo mismo, al solo ser numeros los he puesto como tal
+En web he puesto null al no existir una web del hotel
