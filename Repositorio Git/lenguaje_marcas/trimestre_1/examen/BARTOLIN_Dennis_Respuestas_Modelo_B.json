@@ -1,0 +1,16 @@
+{
+    "respuestas": {
+        "rutaDato": "$.biblioteca.socios[1].prestamos[0][2].titulo",
+        "comoFiltar": "Consultar su id dentro de biblioteca.prestamos y filtraría los registros en los que el campo bibliotecarioId coincida con ese id",
+        "sinDocumento": [2],
+        "erroresDetectados": ["faltan comillas en socio id", "sobran comillas en id del bibliotecario", "Comillas dobles en vez de simples en el campo fecha", "en el campo devuelto, true debe de ser en minusculas", "es necesario un array en el campo notas"],
+        "registroCorregido": {
+            "id": 6,
+            "socioId": 3,
+            "bibliotecarioId": 3,
+            "fecha": "2026-10-23 T 09:15:00",
+            "devuelto": true,
+            "notas": ["Devuelto en buen estado"]
+        }
+    }
+}

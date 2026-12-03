@@ -1,0 +1,84 @@
+{
+    "biblioteca": {
+        
+        "nombre": "Biblioteca municipal Joanot Martorell",
+        
+        "fundacion": 1994,
+        
+        "direccion": {
+            "calle": "Calle Mayor 27",
+            "ciudad": "Gandia",
+            "codigoPostal": "46700",
+            "coordenadas": {
+                "lat": 38.9680,
+                "lng": -0.1810
+            }
+        },
+
+        "configuracion": {
+            "horarioApertura": "08:30",
+            "horacioCierre": "20:30",
+            "diasPrestamo": 21,
+            "abiertoFestivos": true
+
+        },
+
+        "bilbiotecarios": [{
+            "nombre": "Carmen Soler",
+            "seccion": "Sala juvenil",
+            "id": "B-2001",
+            "turnos": ["lunes", "miercoles"],
+            "contacto": {"email": "carmen.soler@bibliogandia.es", "telefono": "+34 600 111 222"}
+        }, {
+            "nombre": "Andres Pastor",
+            "seccion": "Fonoteca",
+            "id": "B-2002",
+            "turnos": ["martes", "jueves", "viernes"],
+            "contacto": {"email": "andres.pastor@bibliogandia.es", "telefono": "+34 600 333 444"}
+        }, {
+            "nombre": "Marta Gil",
+            "seccion": "Fondo Antiguo",
+            "id": "B-2003",
+            "turnos": ["miercoles", "viernes"],
+            "contacto": {"email": "marta.gil@bibliogandia.es", "telefono": "+34 600 555 666"}
+        }],
+
+        "socios": [{
+            "id": "1",
+            "nombre": "Irene Calabuig",
+            "fechaNacimiento": "1979-02-11",
+            "carnet": ["Adulto", "SOC-4408"],
+            "intereses": ["misterio", "poesia"],
+            "prestamos": [
+                ["2026-02-14", "Misterio", {"titulo": "La casa del faro", "autor": "Elvira Soriano", "paginas": 288}],
+                ["2026-05-03", "Poesia", {"titulo": "Versos del agua", "autor": "Carla Esteve", "paginas": 112}]
+            ]
+        }, {
+            "id": "2",
+            "nombre": "Jaume Tormo",
+            "fechaNacimiento": "1951-08-27",
+            "carnet": [],
+            "intereses": ["teatro"],
+            "prestamos": [
+                ["2026-04-19", "Teatro", {"titulo": "Telon de fonfo", "autor": "Rafael Penades", "paginas": 176}]
+            ]
+        }, {
+            "id": "3",
+            "nombre": "Carla Ibañez",
+            "fechaNacimiento": "2009-05-14",
+            "carnet": ["Juvenil", "SOC-9023"],
+            "intereses": [],
+            "prestamos": [
+                ["2026-08-25", "Fantasia", {"titulo": "El bosque de cristal","autor": "Noe Ferrando", "paginas": 224}]
+            ]
+        }],
+
+        "prestamos": [
+            { "id": 1, "socioId": 2, "bibliotecarioId": 3, "fecha": "2026-10-12 T 10:15:00", "devuelto": true, "notas": ["Ampliacion de plazo"] },
+            { "id": 2, "socioId": 1, "bibliotecarioId": 1, "fecha": "2026-10-13 T 16:30:00", "devuelto": true, "notas": [] },
+            { "id": 3, "socioId": 3, "bibliotecarioId": 2, "fecha": "2026-10-16 T 12:00:00", "devuelto": false, "notas": ["Pendiente de devolver"] },
+            { "id": 4, "socioId": 1, "bibliotecarioId": 3, "fecha": "2026-10-15 T 09:45:00", "devuelto": false, "notas": ["Reserva de novedad"] },
+            { "id": 5, "socioId": 2, "bibliotecarioId": 2, "fecha": "2026-10-20 T 18:00:00","devuelto": true,"notas": [] }
+        ]
+    }
+}
